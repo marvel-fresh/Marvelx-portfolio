@@ -1,0 +1,39 @@
+# Query: eyebrow
+# ContextLines: 1
+
+22 results - 2 files
+
+index.html:
+   74            <div class="hero__copy">
+   75:             <p class="eyebrow">
+   77                MARVEL CODE CRAFT <span>—</span> 01
+
+  147            <div class="about-copy reveal">
+  149              <h2 id="about-title">Code, craft,<br />and clear ideas.</h2>
+
+  181              <div>
+  183                <h2 id="skills-title">Tools for <span>good work.</span></h2>
+
+  231              <div>
+  233                <h2 id="work-title">Useful ideas,<br /><span>made real.</span></h2>
+
+  429              <div>
+  431                <h2 id="case-study-title" data-case-title></h2>
+
+  491            <div class="section-heading reveal">
+  493              <h2 id="experience-title">Good work is<br /><span>people work.</span></h2>
+
+  500                <div>
+  502                  <h3>Freelance Web Development</h3>
+
+  510                <div>
+  512                  <h3>Fegigtech</h3>
+
+  524              <div>
+  526                <h2 id="services-title">From first draft<br />to <span>what’s next.</span></h2>
+
+  544            <div class="contact-copy reveal">
+  546              <h2 id="contact-title">Let’s make<br />something <span>matter.</span></h2>
+
+styles.css:
+  
