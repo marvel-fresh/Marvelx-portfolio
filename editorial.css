@@ -21,6 +21,9 @@ body {
 }
 
 .site-header {
+  position: sticky;
+  top: 12px;
+  z-index: 10;
   width: min(1160px, calc(100% - 48px));
   min-height: 62px;
   margin: 20px auto 0;
@@ -29,6 +32,8 @@ body {
   border-radius: 999px;
   background: #1d1e1a;
 }
+
+html { scroll-padding-top: 100px; }
 
 .brand { gap: 10px; }
 .brand__mark {
@@ -370,6 +375,7 @@ body {
 
 @media (max-width: 760px) {
   .site-header {
+    top: 8px;
     width: calc(100% - 32px);
     min-height: 56px;
     margin-top: 12px;
