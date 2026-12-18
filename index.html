@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -41,7 +42,15 @@
 
     <header class="site-header" id="top">
       <a class="brand" href="#top" aria-label="Marvel Code Craft home">
-        <span class="brand__mark" aria-hidden="true">M<span></span></span>
+        <span class="brand__mark" aria-hidden="true">
+          <img
+            src="marvel-code-craft-logo.svg"
+            alt=""
+            width="52"
+            height="52"
+          />
+        </span>
+
         <span class="brand__copy">
           <span class="brand__name">MARVEL CODE CRAFT</span>
           <span class="brand__descriptor">Independent digital practice</span>
@@ -76,7 +85,9 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero__topline">
           <span>INDEPENDENT DIGITAL PRACTICE</span>
-          <span>BASED IN NIGERIA <i aria-hidden="true">/</i> WORKING EVERYWHERE</span>
+          <span>
+            BASED IN NIGERIA <i aria-hidden="true">/</i> WORKING EVERYWHERE
+          </span>
         </div>
 
         <div class="hero__layout">
@@ -107,6 +118,7 @@
               <a class="button button--primary" href="#work">
                 Explore my work <span aria-hidden="true">↗</span>
               </a>
+
               <a class="button button--secondary" href="#contact">
                 Let’s work together <span aria-hidden="true">↗</span>
               </a>
@@ -152,16 +164,12 @@
           <figure class="about-portrait reveal">
             <img
               src="marvellous-suit.jpeg"
-              alt="Marvellous Agbawiene in a navy suit"
+              alt="Marvellous Agbawiene wearing a navy suit"
               width="640"
               height="959"
               loading="lazy"
               decoding="async"
             />
-            <figcaption>
-              <span>MARVELLOUS AGBAWIENE</span>
-              <span>LAGOS, NIGERIA</span>
-            </figcaption>
           </figure>
 
           <div class="about-copy reveal">
@@ -183,18 +191,6 @@
               well-built experience, and helping the people behind it communicate
               clearly online.
             </p>
-
-            <p>
-              I approach problems with curiosity: understand what people need,
-              find the simplest useful solution, and refine the details until
-              everything feels considered. I’m especially interested in the ways
-              digital products and creative technology can make everyday
-              experiences better.
-            </p>
-
-            <a class="text-link" href="#contact">
-              A project in mind? <span aria-hidden="true">↗</span>
-            </a>
           </div>
         </div>
       </section>
@@ -511,20 +507,47 @@
 
               <div class="project__layout">
                 <figure class="project__media project__media--concept">
-                  <div class="concept-sheet">
+                  <div class="concept-sheet concept-sheet--mockup">
                     <span class="concept-sheet__index">CONCEPT STUDY / 03</span>
 
-                    <div class="concept-sheet__main">
-                      <span class="concept-sheet__rule" aria-hidden="true"></span>
-                      <p class="concept-sheet__title">
-                        Shared<br />
-                        <em>savings.</em>
-                      </p>
-                      <p>LEON VEST <span>—</span> AJO / OSUSU</p>
+                    <div
+                      class="leon-device"
+                      aria-label="Illustrative Leon Vest savings dashboard wireframe"
+                    >
+                      <div class="leon-device__top">
+                        <span class="leon-device__logo">LEON<span>.</span></span>
+                        <span class="leon-device__avatar">M</span>
+                      </div>
+
+                      <div class="leon-device__welcome">
+                        <small>GOOD MORNING</small>
+                        <strong>Your savings,<br />moving together.</strong>
+                      </div>
+
+                      <div class="leon-balance">
+                        <small>TOTAL CONTRIBUTIONS</small>
+                        <strong>₦ 240,000</strong>
+                        <span>Illustrative concept value</span>
+                      </div>
+
+                      <div class="leon-device__row">
+                        <span>Active circle</span>
+                        <b>Family Circle</b>
+                      </div>
+
+                      <div class="leon-progress">
+                        <span></span>
+                      </div>
+
+                      <div class="leon-device__tiles">
+                        <span>Contributions</span>
+                        <span>Members</span>
+                        <span>Schedule</span>
+                      </div>
                     </div>
 
                     <span class="concept-sheet__footer">
-                      A DIGITAL CONTRIBUTION PLATFORM CONCEPT
+                      ILLUSTRATIVE UI WIREFRAME / NOT A LIVE PRODUCT
                     </span>
                   </div>
 
@@ -585,7 +608,7 @@
         </div>
       </section>
 
-      <!-- PROJECT DETAILS DIALOG -->
+      <!-- PROJECT NOTES DIALOG -->
       <dialog
         class="case-study-dialog"
         id="project-case-study"
@@ -686,12 +709,10 @@
         <div class="section__inner experience-layout">
           <div class="section-heading reveal">
             <p class="eyebrow"><span>05 / EXPERIENCE</span></p>
-
             <h2 id="experience-title">
               Good work is<br />
               <span>people work.</span>
             </h2>
-
             <p class="experience-intro">
               Practical experience across digital products and social channels.
             </p>
@@ -836,13 +857,23 @@
               <span class="contact-details__label">FIND ME ELSEWHERE</span>
 
               <div class="contact-links">
-                <a
-                  class="contact-placeholder"
-                  href="mailto:agbawienemarvellous@gmail.com"
-                >
-                  Email
-                  <small>agbawienemarvellous@gmail.com</small>
-                </a>
+                <div class="contact-card">
+                  <a
+                    class="contact-placeholder"
+                    href="mailto:agbawienemarvellous@gmail.com"
+                  >
+                    Email
+                    <small>agbawienemarvellous@gmail.com</small>
+                  </a>
+
+                  <button
+                    class="copy-email"
+                    type="button"
+                    data-copy-email="agbawienemarvellous@gmail.com"
+                  >
+                    Copy email
+                  </button>
+                </div>
 
                 <a
                   class="contact-placeholder"
@@ -850,8 +881,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  WhatsApp
-                  <small>08110299170</small>
+                  WhatsApp <small>08110299170</small>
                 </a>
 
                 <a
@@ -860,8 +890,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  GitHub
-                  <small>marvel-fresh</small>
+                  GitHub <small>marvel-fresh</small>
                 </a>
 
                 <a
@@ -870,8 +899,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  LinkedIn
-                  <small>Marvellous Agbawiene</small>
+                  LinkedIn <small>Marvellous Agbawiene</small>
                 </a>
               </div>
             </div>
@@ -933,10 +961,28 @@
       </section>
     </main>
 
+    <div
+      class="copy-toast"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></div>
+
     <!-- FOOTER -->
     <footer class="site-footer">
-      <a class="brand" href="#top" aria-label="Marvel Code Craft — back to top">
-        <span class="brand__mark" aria-hidden="true">M<span></span></span>
+      <a
+        class="brand"
+        href="#top"
+        aria-label="Marvel Code Craft — back to top"
+      >
+        <span class="brand__mark" aria-hidden="true">
+          <img
+            src="marvel-code-craft-logo.svg"
+            alt=""
+            width="52"
+            height="52"
+          />
+        </span>
 
         <span class="brand__copy">
           <span class="brand__name">MARVEL CODE CRAFT</span>
@@ -956,3 +1002,4 @@
     </footer>
   </body>
 </html>
+```
