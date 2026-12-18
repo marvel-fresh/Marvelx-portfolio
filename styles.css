@@ -2088,3 +2088,116 @@ dl {
     aspect-ratio: 0.76;
   }
 }
+
+/* Hero portrait refinement: compact, balanced and side-by-side on desktop */
+.hero__layout {
+  grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+  align-items: center;
+  gap: clamp(38px, 6vw, 88px);
+}
+
+.hero__copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.hero__visual {
+  grid-column: 2;
+  grid-row: 1;
+  min-height: 0;
+  padding: 24px 0;
+}
+
+.hero__photo {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 420px);
+  aspect-ratio: 4 / 5;
+  max-height: 470px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  background: #202020;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.34);
+}
+
+.hero__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+/* Keep decorative portrait rings subtle and neutral. */
+.hero__orbit {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.hero__orbit-node {
+  background: #d0d0d0;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 1000px) {
+  .hero__layout {
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+    gap: 34px;
+  }
+
+  .hero__visual {
+    min-height: 0;
+  }
+
+  .hero__photo {
+    width: min(100%, 380px);
+    max-height: 440px;
+  }
+}
+
+@media (max-width: 880px) {
+  .hero__layout {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .hero__copy,
+  .hero__visual {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .hero__visual {
+    min-height: 0;
+    padding: 0 0 18px;
+  }
+
+  .hero__photo {
+    width: min(78%, 390px);
+    max-height: 460px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero__layout {
+    gap: 34px;
+  }
+
+  .hero__visual {
+    padding-bottom: 8px;
+  }
+
+  .hero__photo {
+    width: min(86%, 350px);
+    max-height: 430px;
+    border-radius: 13px;
+  }
+}
+
+@media (max-width: 460px) {
+  .hero__photo {
+    width: min(92%, 320px);
+    max-height: 390px;
+  }
+}
