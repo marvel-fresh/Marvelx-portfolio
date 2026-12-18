@@ -1,5 +1,36 @@
 document.documentElement.classList.add("has-js");
 
+// Small, locally drawn icons keep the skill tags readable without external assets.
+const skillIconPaths = {
+  React: '<ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none"/>',
+  TypeScript: '<path d="M4 4h16v16H4z"/><path d="M7 9h7m-3.5 0v8m7-7c-3-2-5 2-2 3s3 4-1 4"/>',
+  JavaScript: '<path d="M4 4h16v16H4z"/><path d="M10 9v6c0 3-4 3-4 0m12-5c-3-2-5 2-2 3s3 4-1 4"/>',
+  HTML5: '<path d="M5 3h14l-1.5 16L12 21l-5.5-2z"/><path d="m9 8 1 7 2 1 3-1 .5-4H10"/>',
+  CSS3: '<path d="M5 3h14l-1.5 16L12 21l-5.5-2z"/><path d="M9 8h7l-1 7-3 1-3-1m1-4h5"/>',
+  "Node.js": '<path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="M9 9v6c0 2-3 2-3 0m6-1c2 3 6 0 3-2s-3-4 1-3"/>',
+  PostgreSQL: '<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v11c0 4 16 4 16 0V6M4 11c0 4 16 4 16 0"/>',
+  "Drizzle ORM": '<ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v11c0 4 16 4 16 0V6M4 11c0 4 16 4 16 0"/>',
+  Git: '<path d="m12 2 10 10-10 10L2 12z"/><path d="m8 7 8 8m-4-4v6"/><circle cx="8" cy="7" r="1.5"/><circle cx="16" cy="15" r="1.5"/>',
+  GitHub: '<circle cx="7" cy="5" r="2"/><circle cx="7" cy="19" r="2"/><circle cx="18" cy="6" r="2"/><path d="M7 7v10m11-9c0 5-11 3-11 8"/>',
+  "Visual Studio Code": '<path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-13-3 16"/>',
+  "REST APIs": '<path d="M8 7 3 12l5 5m8-10 5 5-5 5m-3-13-2 16"/>',
+  "API Integrations": '<path d="M8 8h8v8H8zM3 12h5m8 0h5M12 3v5m0 8v5"/>',
+  "UI/UX": '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18m-12 0v11"/>',
+  CapCut: '<path d="m4 6 16 12M4 18 20 6M4 6h16M4 18h16"/>',
+  Vercel: '<path d="m12 4 10 16H2z"/>'
+};
+
+const defaultSkillIcon = '<path d="M4 19h16M7 16v-5m5 5V5m5 11V8"/>';
+document.querySelectorAll(".skill-list li").forEach((item) => {
+  const label = item.textContent.trim();
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  icon.setAttribute("viewBox", "0 0 24 24");
+  icon.setAttribute("aria-hidden", "true");
+  icon.setAttribute("class", "skill-icon");
+  icon.innerHTML = skillIconPaths[label] || defaultSkillIcon;
+  item.prepend(icon);
+});
+
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const menuToggle = document.querySelector(".menu-toggle");
 const siteNav = document.querySelector("#site-nav");
