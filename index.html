@@ -32,8 +32,9 @@
 
     <title>Marvellous Agbawiene — Marvel Code Craft</title>
 
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="marvel-code-craft-logo.svg" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="editorial.css" />
     <script src="script.js" defer></script>
   </head>
 
@@ -83,76 +84,64 @@
     <main id="main" tabindex="-1">
       <!-- HERO -->
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero__topline">
-          <span>INDEPENDENT DIGITAL PRACTICE</span>
-          <span>
-            BASED IN NIGERIA <i aria-hidden="true">/</i> WORKING EVERYWHERE
-          </span>
+        <div class="hero__heading">
+          <p class="hero__badge"><span aria-hidden="true"></span> INDEPENDENT DIGITAL PRACTICE</p>
+          <h1 id="hero-title">Marvellous <span>Agbawiene</span></h1>
+          <p class="hero__role">Full-Stack Web Developer <span>&amp;</span> Social Media Manager.</p>
         </div>
 
-        <div class="hero__layout">
-          <div class="hero__copy">
-            <p class="eyebrow">
-              <span class="eyebrow__rule" aria-hidden="true"></span>
-              MARVEL CODE CRAFT <span>—</span> 01
-            </p>
-
-            <div class="hero__identity">
-              <h1 id="hero-title">
-                Marvellous<br />
-                <span>Agbawiene</span>
-              </h1>
-            </div>
-
-            <p class="hero__role">
-              Full-Stack Web Developer
-              <span aria-hidden="true">&amp;</span>
-              Social Media Manager.
-            </p>
-
-            <p class="hero__intro">
-              “I build digital products and experiences that solve real problems.”
-            </p>
-
-            <div class="hero__actions">
-              <a class="button button--primary" href="#work">
-                Explore my work <span aria-hidden="true">↗</span>
-              </a>
-
-              <a class="button button--secondary" href="#contact">
-                Let’s work together <span aria-hidden="true">↗</span>
-              </a>
-            </div>
+        <div class="hero__stage">
+          <div class="hero__aside hero__aside--left">
+            <span class="hero__aside-label">THE PRACTICE</span>
+            <p>“I build digital products and experiences that solve real problems.”</p>
           </div>
 
-          <div class="hero__visual reveal">
-            <span class="hero__orbit hero__orbit--outer" aria-hidden="true"></span>
-            <span class="hero__orbit hero__orbit--inner" aria-hidden="true"></span>
-            <span class="hero__orbit-node hero__orbit-node--top" aria-hidden="true"></span>
-            <span class="hero__orbit-node hero__orbit-node--side" aria-hidden="true"></span>
-
+          <div class="hero__visual">
+            <span class="hero__halo" aria-hidden="true"></span>
             <figure class="hero__photo">
-              <img
-                src="marvellous-agbawiene.jpeg"
-                alt="Portrait of Marvellous Agbawiene"
-                width="640"
-                height="959"
-                fetchpriority="high"
-                decoding="async"
-              />
+              <img src="marvellous-agbawiene.jpeg" alt="Portrait of Marvellous Agbawiene"
+                width="640" height="959" fetchpriority="high" decoding="async" />
             </figure>
           </div>
+
+          <div class="hero__aside hero__aside--right">
+            <span class="hero__aside-label">BASED IN NIGERIA</span>
+            <p>Working everywhere.</p>
+          </div>
+        </div>
+
+        <div class="hero__actions">
+          <a class="button button--primary" href="#work">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="button button--secondary" href="#contact">Let’s work together <span aria-hidden="true">↗</span></a>
         </div>
 
         <div class="hero__footer">
           <span>PRODUCTS / INTERFACES / DIGITAL CULTURE</span>
-          <a href="#about" class="scroll-cue">
-            SCROLL TO EXPLORE <span aria-hidden="true">↓</span>
-          </a>
+          <a href="#about" class="scroll-cue">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a>
           <span>01 — 07</span>
         </div>
       </section>
 
+      <div class="service-marquee" aria-label="Services">
+        <div class="service-marquee__track">
+          <div class="service-marquee__group">
+            <span>Website development</span><i aria-hidden="true">✳</i>
+            <span>Web applications</span><i aria-hidden="true">✳</i>
+            <span>Admin dashboards</span><i aria-hidden="true">✳</i>
+            <span>Responsive design</span><i aria-hidden="true">✳</i>
+            <span>Social media management</span><i aria-hidden="true">✳</i>
+            <span>Website maintenance</span><i aria-hidden="true">✳</i>
+          </div>
+          <div class="service-marquee__group" aria-hidden="true">
+            <span>Website development</span><i>✳</i>
+            <span>Web applications</span><i>✳</i>
+            <span>Admin dashboards</span><i>✳</i>
+            <span>Responsive design</span><i>✳</i>
+            <span>Social media management</span><i>✳</i>
+            <span>Website maintenance</span><i>✳</i>
+          </div>
+        </div>
+      </div>
       <!-- ABOUT -->
       <section
         class="section about-section"

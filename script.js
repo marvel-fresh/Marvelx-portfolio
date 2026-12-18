@@ -8,6 +8,27 @@ const formStatus = document.querySelector(".form-status");
 const currentYear = document.querySelector("#current-year");
 const caseStudyDialog = document.querySelector(".case-study-dialog");
 
+const copyEmailButton = document.querySelector("[data-copy-email]");
+const copyToast = document.querySelector(".copy-toast");
+let copyToastTimer;
+
+if (copyEmailButton && copyToast) {
+  copyEmailButton.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(copyEmailButton.dataset.copyEmail);
+      copyToast.textContent = "Email copied to clipboard.";
+    } catch {
+      copyToast.textContent = "Copy unavailable. You can select the email address shown here.";
+    }
+    copyToast.classList.add("is-visible");
+    window.clearTimeout(copyToastTimer);
+    copyToastTimer = window.setTimeout(() => {
+      copyToast.classList.remove("is-visible");
+      copyToast.textContent = "";
+    }, 4000);
+  });
+}
+
 if (currentYear) {
   currentYear.textContent = String(new Date().getFullYear());
 }
