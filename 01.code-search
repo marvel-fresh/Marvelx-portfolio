@@ -1,0 +1,18 @@
+# Query: 01
+# ContextLines: 1
+
+
+styles.css:
+   709  .hero__project-preview a:hover img {
+   710:   transform: scale(1.015);
+   711  }
+
+  1047  .project__media > a:hover .project__image {
+  1048:   transform: scale(1.012);
+  1049  }
+
+  2108      scroll-behavior: auto !important;
+  2109:     animation-duration: .01ms !important;
+  2110      animation-iteration-count: 1 !important;
+  2111:     transition-duration: .01ms !important;
+  2112    }
